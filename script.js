@@ -1118,7 +1118,7 @@ const MEDIA = {
         note: 'Vídeo "Apple Watch Series 10 Reveal (4K, 60)", do canal Apple Spectrum, incorporado do YouTube. A reprodução depende da conexão com a internet.',
         src: './media/watch.mp4',
         localNote: 'Prévia local do Apple Watch Series 10, reproduzida do próprio site. O vídeo completo do YouTube aparece quando a página é aberta por um servidor.',
-        poster: './img/apple-watch.png',
+        poster: './apple-watch.png',
         volume: 0.9
     },
     'Air Pods Max': {
@@ -1132,7 +1132,7 @@ const MEDIA = {
         localType: 'audio',
         src: './media/airpods.mp4',
         localNote: 'Demonstração local: clipe mudo do AirPods Max com som sintetizado ao vivo. Use o botão de som para ligar ou desligar.',
-        poster: './img/air-pods.png',
+        poster: './air-pods.png',
         volume: 0.85
     },
     'Vision Pro': {
@@ -1146,7 +1146,7 @@ const MEDIA = {
         localType: 'vr',
         src: './media/vision.mp4',
         localNote: 'Prévia local em 3D do Vision Pro, reproduzida do próprio site. O vídeo de introdução do YouTube aparece quando a página é aberta por um servidor.',
-        poster: './img/vision-pro.png',
+        poster: './vision-pro.png',
         volume: 0.9
     }
 };
