@@ -1,0 +1,527 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Menãos Store - Apple Watch Series 10, AirPods Max e Vision Pro com condições especiais.">
+    <meta name="theme-color" content="#0f0f1e">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Menãos Store</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img class="logo-mark" src="./img/apple-logo.png" alt="" width="30" height="36"
+                aria-hidden="true">
+            <span>menãos store</span>
+        </div>
+
+        <nav id="menu" aria-label="Navegação principal">
+            <ul>
+                <li><a href="#home">home</a></li>
+                <li><a href="#produtos">produtos</a></li>
+                <li><a href="#contatos">contatos</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="cart-btn" id="cart-btn" type="button" aria-label="Carrinho com 0 itens">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                    <path d="M3 6h18" />
+                    <path d="M16 10a4 4 0 0 1-8 0" />
+                </svg>
+                <span class="cart-count" id="cart-count">0</span>
+            </button>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container" id="home">
+        <canvas class="meteors" id="meteors" aria-hidden="true"></canvas>
+
+        <div class="tech-circle" aria-hidden="true">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+
+        <div class="list">
+            <!-- 01 -->
+            <div class="item active" id="produtos" data-accent="#00f7ff" data-accent-rgb="0, 247, 255"
+                data-accent-2="#0066ff" aria-hidden="false">
+                <div class="product-img">
+                    <div class="product-spin">
+                        <img src="./img/apple-watch.png" alt="Apple Watch Series 10">
+                    </div>
+                </div>
+
+                <div class="content">
+                    <p class="product-tag">novo lançamento</p>
+                    <h1 class="product-name">Apple Watch Series 10</h1>
+                    <p class="description">
+                        O Apple Watch Series 10 é o smartwatch da Apple com caixa mais fina (9,7 mm de
+                        espessura) e tela OLED ampla até 40% mais brilhante, voltado para monitoramento de
+                        saúde, atividades físicas e conectividade no pulso.
+                    </p>
+
+                    <div class="price-row">
+                        <p class="price"><span class="currency">R$</span><span class="value"
+                                data-price="4299">4.299,00</span></p>
+                        <p class="installments">ou <strong>12x</strong> de <strong>R$ 358,25</strong> sem juros</p>
+                    </div>
+
+                    <div class="variants" role="group" aria-label="Escolha a cor">
+                        <span class="variants-label">cor:</span>
+                        <button class="variant active" type="button" style="--swatch: #e6e9ee"
+                            data-filter="brightness(1)" aria-label="Prata" aria-pressed="true"></button>
+                        <button class="variant" type="button" style="--swatch: #4a4f57"
+                            data-filter="brightness(.65) saturate(.55) contrast(1.1)" aria-label="Grafite"
+                            aria-pressed="false"></button>
+                        <button class="variant" type="button" style="--swatch: #e8c9a0"
+                            data-filter="sepia(.4) hue-rotate(-18deg) saturate(2) brightness(1.1)" aria-label="Ouro"
+                            aria-pressed="false"></button>
+                        <span class="variant-name">prata</span>
+                    </div>
+
+                    <ul class="badges">
+                        <li class="badge">frete grátis</li>
+                        <li class="badge">garantia 12 meses</li>
+                    </ul>
+
+                    <div class="actions">
+                        <button class="btn btn-buy" type="button">comprar</button>
+                        <button class="btn btn-ghost" type="button">saiba mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 02 -->
+            <div class="item" data-accent="#ff5ce1" data-accent-rgb="255, 92, 225" data-accent-2="#7a5cff"
+                aria-hidden="true">
+                <div class="product-img">
+                    <div class="product-spin">
+                        <img src="./img/air-pods.png" alt="AirPods Max">
+                    </div>
+                </div>
+
+                <div class="content">
+                    <p class="product-tag">som premium</p>
+                    <h2 class="product-name">Air Pods Max</h2>
+                    <p class="description">
+                        Experimente um som de alta fidelidade com driver dinâmico criado pela Apple,
+                        Cancelamento Ativo de Ruído, Áudio Espacial Personalizado e conforto premium
+                        para ouvir música do seu jeito.
+                    </p>
+
+                    <div class="price-row">
+                        <p class="price"><span class="currency">R$</span><span class="value"
+                                data-price="5599">5.599,00</span></p>
+                        <p class="installments">ou <strong>12x</strong> de <strong>R$ 466,58</strong> sem juros</p>
+                    </div>
+
+                    <div class="variants" role="group" aria-label="Escolha a cor">
+                        <span class="variants-label">cor:</span>
+                        <button class="variant active" type="button" style="--swatch: #dfe3e8"
+                            data-filter="brightness(1)" aria-label="Prata" aria-pressed="true"></button>
+                        <button class="variant" type="button" style="--swatch: #2c2f38"
+                            data-filter="brightness(.6) saturate(.4) contrast(1.15)" aria-label="Meia-noite"
+                            aria-pressed="false"></button>
+                        <button class="variant" type="button" style="--swatch: #f0c6d0"
+                            data-filter="sepia(.35) hue-rotate(-25deg) saturate(1.9) brightness(1.15)"
+                            aria-label="Rosa" aria-pressed="false"></button>
+                        <span class="variant-name">prata</span>
+                    </div>
+
+                    <ul class="badges">
+                        <li class="badge">frete grátis</li>
+                        <li class="badge">pronta entrega</li>
+                    </ul>
+
+                    <div class="actions">
+                        <button class="btn btn-buy" type="button">comprar</button>
+                        <button class="btn btn-ghost" type="button">saiba mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 03 -->
+            <div class="item" data-accent="#4f8dff" data-accent-rgb="79, 141, 255" data-accent-2="#6a5cff"
+                aria-hidden="true">
+                <div class="product-img">
+                    <div class="product-spin">
+                        <img src="./img/vision-pro.png" alt="Apple Vision Pro">
+                    </div>
+                </div>
+
+                <div class="content">
+                    <p class="product-tag">alta performance</p>
+                    <h2 class="product-name">Vision Pro</h2>
+                    <p class="description">
+                        A Apple descreve o Vision Pro como um "computador espacial" que permite a
+                        integração de meios digitais com o mundo real. O equipamento utiliza
+                        interfaces físicas, como gestos, rastreamento ocular e voz, rodando o visionOS.
+                    </p>
+
+                    <div class="price-row">
+                        <p class="price"><span class="currency">R$</span><span class="value"
+                                data-price="29999">29.999,00</span></p>
+                        <p class="installments">ou <strong>12x</strong> de <strong>R$ 2.499,92</strong> sem juros</p>
+                    </div>
+
+                    <div class="variants" role="group" aria-label="Escolha a cor">
+                        <span class="variants-label">cor:</span>
+                        <button class="variant active" type="button" style="--swatch: #e6e9ee"
+                            data-filter="brightness(1)" aria-label="Prata" aria-pressed="true"></button>
+                        <button class="variant" type="button" style="--swatch: #3a3d44"
+                            data-filter="brightness(.6) saturate(.4) contrast(1.15)" aria-label="Grafite"
+                            aria-pressed="false"></button>
+                        <button class="variant" type="button" style="--swatch: #5b8bd0"
+                            data-filter="hue-rotate(200deg) saturate(1.6) brightness(.95)" aria-label="Azul"
+                            aria-pressed="false"></button>
+                        <span class="variant-name">prata</span>
+                    </div>
+
+                    <ul class="badges">
+                        <li class="badge">frete grátis</li>
+                        <li class="badge">garantia 12 meses</li>
+                    </ul>
+
+                    <div class="actions">
+                        <button class="btn btn-buy" type="button">comprar</button>
+                        <button class="btn btn-ghost" type="button">saiba mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="arrows">
+                <button class="arrow-btn" id="prev" type="button" aria-label="Produto anterior">
+                    <img width="50" height="50"
+                        src="https://img.icons8.com/ios-filled/50/ffffff/circled-chevron-left.png"
+                        alt="">
+                </button>
+
+                <button class="arrow-btn" id="next" type="button" aria-label="Próximo produto">
+                    <img width="50" height="50"
+                        src="https://img.icons8.com/ios-filled/50/ffffff/circled-chevron-right.png"
+                        alt="">
+                </button>
+            </div>
+
+            <div class="thumbs" role="tablist" aria-label="Produtos">
+                <button class="thumb active" type="button" role="tab" aria-selected="true"
+                    aria-label="Apple Watch Series 10">
+                    <img src="./img/apple-watch.png" alt="">
+                </button>
+                <button class="thumb" type="button" role="tab" aria-selected="false" aria-label="AirPods Max">
+                    <img src="./img/air-pods.png" alt="">
+                </button>
+                <button class="thumb" type="button" role="tab" aria-selected="false" aria-label="Vision Pro">
+                    <img src="./img/vision-pro.png" alt="">
+                </button>
+            </div>
+
+            <div class="indicators">
+                <div class="numbers"><span class="current">01</span><span class="total">/ 03</span></div>
+                <div class="dots" role="group" aria-label="Selecionar produto">
+                    <button class="dot active" type="button" aria-label="Ir para o produto 1"
+                        aria-current="true"></button>
+                    <button class="dot" type="button" aria-label="Ir para o produto 2" aria-current="false"></button>
+                    <button class="dot" type="button" aria-label="Ir para o produto 3" aria-current="false"></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="progress" aria-hidden="true"><span></span></div>
+
+        <p class="sr-only" id="slide-status" aria-live="polite">Produto 1 de 3: Apple Watch Series 10</p>
+    </main>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+    <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title"
+        aria-hidden="true" hidden>
+        <div class="drawer-header">
+            <div>
+                <p class="drawer-kicker">checkout ilustrativo</p>
+                <h2 id="drawer-title">seu pedido</h2>
+            </div>
+            <button class="drawer-close" id="drawer-close" type="button" aria-label="Fechar carrinho">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" aria-hidden="true">
+                    <path d="M6 6l12 12M18 6 6 18" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="drawer-body" id="drawer-body">
+            <section class="cart-section">
+                <h3 class="section-title">itens <span id="cart-items-count">(0)</span></h3>
+                <ul class="cart-items" id="cart-items"></ul>
+                <p class="cart-empty" id="cart-empty">Seu carrinho está vazio.</p>
+            </section>
+
+            <section class="cart-section">
+                <h3 class="section-title">entrega</h3>
+                <form class="cep-form" id="cep-form" novalidate>
+                    <label class="field-label" for="cep-input">buscar cep</label>
+                    <div class="cep-row">
+                        <input class="input" id="cep-input" name="cep" type="text" inputmode="numeric"
+                            autocomplete="postal-code" placeholder="00000-000" maxlength="9"
+                            aria-describedby="cep-error">
+                        <button class="btn btn-small" id="cep-submit" type="submit">buscar</button>
+                    </div>
+                    <p class="field-error" id="cep-error" role="alert"></p>
+                </form>
+
+                <div class="cep-result" id="cep-result" hidden>
+                    <p class="cep-tag">endereço ilustrativo</p>
+                    <p class="cep-address" id="cep-address"></p>
+
+                    <div class="field-row">
+                        <label class="field">
+                            <span class="field-label">número</span>
+                            <input class="input" id="address-number" type="text" inputmode="numeric"
+                                placeholder="123">
+                        </label>
+                        <label class="field">
+                            <span class="field-label">complemento</span>
+                            <input class="input" id="address-complement" type="text" placeholder="apto 42">
+                        </label>
+                    </div>
+
+                    <div class="shipping-options" id="shipping-options">
+                        <label class="option-card is-selected">
+                            <input class="sr-only" type="radio" name="frete" value="padrao" checked>
+                            <span class="option-body">
+                                <span class="option-title">entrega padrão</span>
+                                <span class="option-meta">5 a 8 dias úteis</span>
+                            </span>
+                            <span class="option-price">grátis</span>
+                        </label>
+                        <label class="option-card">
+                            <input class="sr-only" type="radio" name="frete" value="expresso">
+                            <span class="option-body">
+                                <span class="option-title">entrega expressa</span>
+                                <span class="option-meta">2 a 3 dias úteis</span>
+                            </span>
+                            <span class="option-price">R$ 29,90</span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cart-section">
+                <h3 class="section-title">pagamento</h3>
+
+                <div class="payment-methods" role="radiogroup" aria-label="Forma de pagamento">
+                    <label class="payment-card is-selected">
+                        <input class="sr-only" type="radio" name="payment" value="credito" checked>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                            <rect x="2" y="5" width="20" height="14" rx="3" />
+                            <path d="M2 10h20" />
+                        </svg>
+                        <span class="payment-title">crédito</span>
+                        <span class="payment-meta">até 12x</span>
+                    </label>
+
+                    <label class="payment-card">
+                        <input class="sr-only" type="radio" name="payment" value="debito">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                            <rect x="2" y="5" width="20" height="14" rx="3" />
+                            <path d="M2 10h20" />
+                            <path d="M6 15h4" />
+                        </svg>
+                        <span class="payment-title">débito</span>
+                        <span class="payment-meta">à vista</span>
+                    </label>
+
+                    <label class="payment-card">
+                        <input class="sr-only" type="radio" name="payment" value="pix">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 2.6 21.4 12 12 21.4 2.6 12Z" />
+                            <path d="M8.6 12 12 8.6 15.4 12 12 15.4Z" />
+                        </svg>
+                        <span class="payment-title">pix</span>
+                        <span class="payment-meta">5% off</span>
+                    </label>
+                </div>
+
+                <div class="payment-panel" id="panel-credito">
+                    <label class="field">
+                        <span class="field-label">nome no cartão</span>
+                        <input class="input" id="cc-name" type="text" autocomplete="cc-name"
+                            placeholder="como está impresso">
+                    </label>
+                    <label class="field">
+                        <span class="field-label">número do cartão</span>
+                        <input class="input" id="cc-number" type="text" inputmode="numeric" autocomplete="cc-number"
+                            placeholder="0000 0000 0000 0000" maxlength="19">
+                    </label>
+                    <div class="field-row">
+                        <label class="field">
+                            <span class="field-label">validade</span>
+                            <input class="input" id="cc-exp" type="text" inputmode="numeric" autocomplete="cc-exp"
+                                placeholder="MM/AA" maxlength="5">
+                        </label>
+                        <label class="field">
+                            <span class="field-label">cvv</span>
+                            <input class="input" id="cc-cvv" type="text" inputmode="numeric" autocomplete="cc-csc"
+                                placeholder="123" maxlength="4">
+                        </label>
+                    </div>
+                    <label class="field">
+                        <span class="field-label">parcelas</span>
+                        <select class="input" id="cc-installments"></select>
+                    </label>
+                </div>
+
+                <div class="payment-panel" id="panel-debito" hidden>
+                    <label class="field">
+                        <span class="field-label">nome no cartão</span>
+                        <input class="input" id="dc-name" type="text" autocomplete="cc-name"
+                            placeholder="como está impresso">
+                    </label>
+                    <label class="field">
+                        <span class="field-label">número do cartão</span>
+                        <input class="input" id="dc-number" type="text" inputmode="numeric" autocomplete="cc-number"
+                            placeholder="0000 0000 0000 0000" maxlength="19">
+                    </label>
+                    <div class="field-row">
+                        <label class="field">
+                            <span class="field-label">validade</span>
+                            <input class="input" id="dc-exp" type="text" inputmode="numeric" autocomplete="cc-exp"
+                                placeholder="MM/AA" maxlength="5">
+                        </label>
+                        <label class="field">
+                            <span class="field-label">cvv</span>
+                            <input class="input" id="dc-cvv" type="text" inputmode="numeric" autocomplete="cc-csc"
+                                placeholder="123" maxlength="4">
+                        </label>
+                    </div>
+                    <p class="panel-note">Débito à vista — o valor total é debitado em uma única vez.</p>
+                </div>
+
+                <div class="payment-panel" id="panel-pix" hidden>
+                    <div class="pix-qr" id="pix-qr" role="img" aria-label="QR Code Pix ilustrativo"></div>
+                    <div class="pix-code">
+                        <input class="input" id="pix-code" type="text" readonly
+                            value="00020126580014BR.GOV.BCB.PIX0136menaos-store-ilustrativo5204000053039865802BR5913Menaos Store6009Sao Paulo62070503***6304ABCD">
+                        <button class="btn btn-ghost btn-small" id="pix-copy" type="button">copiar</button>
+                    </div>
+                    <p class="panel-note">Pix ilustrativo com 5% de desconto. Nenhuma cobrança é gerada.</p>
+                </div>
+
+                <p class="field-error" id="payment-error" role="alert"></p>
+            </section>
+
+            <section class="summary" aria-live="polite">
+                <div class="summary-row"><span>subtotal</span><span id="summary-subtotal">R$ 0,00</span></div>
+                <div class="summary-row"><span>entrega</span><span id="summary-shipping">a calcular</span></div>
+                <div class="summary-row discount" id="summary-discount-row" hidden>
+                    <span>desconto pix (5%)</span><span id="summary-discount">- R$ 0,00</span>
+                </div>
+                <div class="summary-row total"><span>total</span><span id="summary-total">R$ 0,00</span></div>
+
+                <button class="btn btn-buy btn-block" id="checkout-btn" type="button">finalizar pedido</button>
+                <p class="checkout-note">Checkout ilustrativo: nenhum dado é enviado e nenhuma cobrança é feita.
+                </p>
+            </section>
+        </div>
+
+        <div class="drawer-success" id="drawer-success" hidden>
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <h3>pedido confirmado!</h3>
+            <p class="success-order" id="success-order"></p>
+            <p class="success-text">
+                Pagamento em <strong id="success-method">pix</strong> aprovado de forma ilustrativa.
+            </p>
+            <button class="btn btn-block" id="success-close" type="button">continuar comprando</button>
+        </div>
+    </aside>
+
+    <div class="media-backdrop" id="media-backdrop" hidden></div>
+
+    <section class="media-modal" id="media-modal" role="dialog" aria-modal="true" aria-labelledby="media-title"
+        aria-hidden="true" hidden>
+        <button class="media-close" id="media-close" type="button" aria-label="Fechar experiência">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+        </button>
+
+        <div class="media-stage">
+            <video class="media-video" id="media-video" playsinline preload="metadata" controls></video>
+
+            <iframe class="media-frame" id="media-frame" title="" allowfullscreen hidden
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+            <div class="media-fallback" id="media-fallback" hidden>
+                <img id="media-fallback-img" alt="">
+                <p>Mídia ilustrativa indisponível no momento.</p>
+            </div>
+
+            <span class="media-badge" id="media-badge">vídeo</span>
+            <div class="media-equalizer" id="media-equalizer" aria-hidden="true"></div>
+            <div class="media-shine" aria-hidden="true"></div>
+        </div>
+
+        <div class="media-info">
+            <p class="media-kicker" id="media-kicker">experiência</p>
+            <h3 class="media-title" id="media-title">Produto</h3>
+            <p class="media-description" id="media-description"></p>
+
+            <ul class="media-specs" id="media-specs"></ul>
+
+            <div class="media-actions">
+                <button class="btn media-replay" id="media-replay" type="button">reproduzir novamente</button>
+                <button class="btn media-sound" id="media-sound" type="button" aria-pressed="true">
+                    <svg class="sound-on-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <path d="M11 5 6 9H2v6h4l5 4Z" />
+                        <path d="M15.5 8.5a5 5 0 0 1 0 7" />
+                        <path d="M18.5 5.5a9 9 0 0 1 0 13" />
+                    </svg>
+                    <svg class="sound-off-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <path d="M11 5 6 9H2v6h4l5 4Z" />
+                        <path d="m16 9 6 6M22 9l-6 6" />
+                    </svg>
+                    <span id="media-sound-label">som ligado</span>
+                </button>
+            </div>
+
+            <p class="media-note" id="media-note">
+                Conteúdo ilustrativo gerado para demonstração. Nenhum áudio é enviado ou armazenado.
+            </p>
+        </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
